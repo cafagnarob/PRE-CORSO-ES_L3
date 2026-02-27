@@ -1,0 +1,131 @@
+body{
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    height: 100vh;
+}
+.main-section{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 89%;
+}
+
+.image-container{
+    height: 500px;
+    width: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: #dfdfdf;
+}
+
+.image-container-BU{
+    height: 500px;
+    width: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: #000000;
+}
+
+.image-container-prof{
+    height: 100%;
+}
+
+h1{
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 64px;
+  margin-bottom: 0;
+  color: red;
+}
+
+h3{
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  margin: 0;
+}
+
+h6{
+    padding: 22px;
+    margin-bottom: 0px;
+    margin-top: 56px;
+    color: rgb(255, 255, 255);
+    border-radius: 6px ;
+}
+
+ul{
+    padding: 0;
+    list-style-type: none;
+}
+
+li{
+    padding: 6px 0 6px 22px;
+}
+
+footer{
+    background-color: black;
+    color: #dfdfdf;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Autore{
+    font-weight: 600;
+    font-style: oblique;
+    color: black
+}
+
+
+
+.Home{
+    color: #dfdfdf;
+}
+
+.didascalia{
+    margin: 0 10px;
+}
+
+.profilo-tex{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.profilo{
+    margin: 0;
+    width: 90vh;
+}
+
+.portfolio{
+    color: #000000;
+    padding: 22px;
+}
+
+.info{
+    justify-content: space-around;
+}
+
+p{
+    margin: 0;
+}
+
+.foto_profilo{
+    height: 100%;
+}
+
+.text{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
